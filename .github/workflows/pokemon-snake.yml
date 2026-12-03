@@ -1,0 +1,58 @@
+name: Pokémon snake + activity
+
+# Builds every image the profile READMEs read from the `output` branch:
+#   - original snakes (github-snake.svg / -dark.svg / ocean.gif) used by the current README
+#   - one Pokémon-coloured snake per design, light + dark
+#   - one themed 31-day activity graph per design (replaces the dead github-readme-activity-graph service)
+# Only the built-in GITHUB_TOKEN is used. No personal access token or secret is needed.
+
+on:
+  schedule:
+    - cron: "17 */6 * * *" # every 6 hours (odd minute avoids the top-of-hour queue)
+  workflow_dispatch: # manual: Actions tab -> "Pokémon snake + activity" -> Run workflow
+  push:
+    branches: [main]
+
+permissions:
+  contents: write # needed to push the `output` branch
+
+concurrency:
+  group: pokemon-output
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - run: mkdir -p dist/pokemon
+
+      - name: Generate snakes
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+            dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
+            dist/pokemon/snake-01-pokedex-light.svg?color_snake=#a040a0&color_dots=#e3dcc4,#9bbc0f,#8bac0f,#306230,#0f380f&color_background=#f4ecd8
+            dist/pokemon/snake-01-pokedex-dark.svg?color_snake=#d890d8&color_dots=#2a2a2a,#306230,#5a8a1a,#8bac0f,#9bbc0f&color_background=#1a1a1a
+            dist/pokemon/snake-04-emerald-light.svg?color_snake=#2f8f4f&color_dots=#e8e0c0,#b8e0a0,#70c070,#30a860,#206838&color_background=#f8f0d8
+            dist/pokemon/snake-04-emerald-dark.svg?color_snake=#e8d048&color_dots=#1e2e24,#2a5a3a,#30a860,#70c070,#c8f0a8&color_background=#142018
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate activity graphs
+        run: python3 pokemon/_tools/activity.py dist/pokemon
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish to output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+          commit_message: "Update snakes + activity [skip ci]"
