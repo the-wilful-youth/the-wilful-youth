@@ -44,7 +44,7 @@ alt texts, copies the result to your root `README.md`, and commits it, usually w
   centre-cropped to the frame. Set `photo_style = "photo"` for the plain photo instead of pixel art,
   or `photo = ""` to show the monogram. Phone photos can contain your location: export or
   screenshot the picture first, or crop it like `portrait.jpg` was.
-  The original `assets/photo.jpg` is git-ignored and never uploaded.
+  A file named `photo.jpg` is git-ignored, so you can keep an uncropped original next to it safely.
 - **Don't edit the root `README.md` directly;** the Action overwrites it. For layout or link changes,
   edit `pokemon/04-emerald/README.md`; pushing that also triggers the rebuild.
 - **Locally:** `python3 pokemon/04-emerald/assets/build.py && pokemon/use.sh 04-emerald`
