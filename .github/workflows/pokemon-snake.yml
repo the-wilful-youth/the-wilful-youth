@@ -39,8 +39,8 @@ jobs:
             dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
             dist/pokemon/snake-01-pokedex-light.svg?color_snake=#a040a0&color_dots=#e3dcc4,#9bbc0f,#8bac0f,#306230,#0f380f&color_background=#f4ecd8
             dist/pokemon/snake-01-pokedex-dark.svg?color_snake=#d890d8&color_dots=#2a2a2a,#306230,#5a8a1a,#8bac0f,#9bbc0f&color_background=#1a1a1a
-            dist/pokemon/snake-04-emerald-light.svg?color_snake=#2f8f4f&color_dots=#e8e0c0,#b8e0a0,#70c070,#30a860,#206838&color_background=#f8f0d8
-            dist/pokemon/snake-04-emerald-dark.svg?color_snake=#e8d048&color_dots=#1e2e24,#2a5a3a,#30a860,#70c070,#c8f0a8&color_background=#142018
+            dist/pokemon/snake-04-emerald-light.svg?color_snake=#f8d030&color_dots=#efe6d0,#f4b4a4,#eb745c,#e84830,#f8b820&color_background=#fff8e8
+            dist/pokemon/snake-04-emerald-dark.svg?color_snake=#f8d030&color_dots=#1e222e,#6e2424,#b03028,#e84830,#f8d030&color_background=#141820
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
