@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="pokemon/04-emerald/assets/title.svg" width="100%" alt="Title screen: Anurag Bhowmick, Student Version. Student • Builder • Explorer. Press Start.">
-
-<br><br>
-
 <img src="pokemon/04-emerald/assets/trainer-card.svg" width="100%" alt="Trainer card. Name: Anurag Bhowmick. ID: the-wilful-youth. Class: CS student. Status: Online. Pronouns: he/him. Mindset: learn→build→ship→improve→repeat. Badges: Languages, Web &amp; Backend, Data &amp; AI, Databases, Cloud &amp; Tools, Creative.">
 
 <br><br><br>

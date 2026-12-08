@@ -636,7 +636,7 @@ def sync_readme():
              for i, (dex, sp, _, _) in enumerate(P["party"], 1)]
     s = replace_between(s, 'alt="Pokémon party menu">\n\n', '\n\n<img src="assets/bag.svg"',
                         "<br><br>\n\n" + "\n&nbsp;&nbsp;&nbsp;\n".join(slots[0:2]) + "\n<br><br>\n" + "\n&nbsp;&nbsp;&nbsp;\n".join(slots[2:4]) + "\n<br><br>\n" + "\n&nbsp;&nbsp;&nbsp;\n".join(slots[4:6]) + "\n\n<br><br><br>", "party block")
-    for key in ("title", "trainer-card", "bag", "save-top"):
+    for key in ("trainer-card", "bag", "save-top"):
         s, n = re.subn(r'(<img src="assets/%s\.svg"[^>]*?\balt=")[^"]*"' % re.escape(key), lambda m: m.group(1) + A(ALT[key]) + '"', s)
         if n != 1:
             raise ProfileError(f"README.md: expected exactly one assets/{key}.svg image, found {n}")
