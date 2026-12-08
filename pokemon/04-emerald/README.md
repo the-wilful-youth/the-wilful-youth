@@ -41,7 +41,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-wilful-youth/the-wilful-youth/output/pokemon/snake-04-emerald-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/the-wilful-youth/the-wilful-youth/output/pokemon/snake-04-emerald-light.svg">
-  <img width="100%" alt="Contribution snake eating the-wilful-youth's contribution graph" src="https://raw.githubusercontent.com/the-wilful-youth/the-wilful-youth/output/pokemon/snake-04-emerald-dark.svg">
+  <img width="100%" alt="Pikachu running across the-wilful-youth's contribution graph" src="https://raw.githubusercontent.com/the-wilful-youth/the-wilful-youth/output/pokemon/snake-04-emerald-dark.svg">
 </picture>
 
 <br><br><br>
