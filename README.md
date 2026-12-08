@@ -4,28 +4,27 @@
 
 <br><br>
 
-<img src="pokemon/04-emerald/assets/intro.svg" width="100%" alt="New game. A professor's dialogue boxes introduce Anurag: Hi! Sorry to keep you waiting! Welcome to the world of Anurag Bhowmick. He's a computer science student. He/him. Trainers know him as the-wilful-youth. He explores AI, machine learning, modern systems and full stack dev. He builds things that make people go &quot;wait, how did you do that?&quot; His tools? Whatever gets the job done. Right now: building, learning, trying. His adventure is about to unfold! Scroll down and leap into the world.">
-
-<br>
-
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/261.gif" height="56" alt="A wild Poochyena runs across the lab floor, as in the Emerald intro">
-
-<br><br>
-
 <img src="pokemon/04-emerald/assets/trainer-card.svg" width="100%" alt="Trainer card. Name: Anurag Bhowmick. ID: the-wilful-youth. Class: CS student. Status: Online. Pronouns: he/him. Mindset: learn→build→ship→improve→repeat. Badges: Languages, Web &amp; Backend, Data &amp; AI, Databases, Cloud &amp; Tools, Creative.">
 
 <br><br><br>
 
 <img src="pokemon/04-emerald/assets/party-top.svg" width="100%" alt="Pokémon party menu">
 
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/384.png" width="7%" alt="Rayquaza"><img src="pokemon/04-emerald/assets/party-1.svg" width="41%" alt="Slot 1, Rayquaza: full-stack, ground to sky">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/376.png" width="7%" alt="Metagross"><img src="pokemon/04-emerald/assets/party-2.svg" width="41%" alt="Slot 2, Metagross: AI, four brains">
-<br>
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/351.png" width="7%" alt="Castform"><img src="pokemon/04-emerald/assets/party-3.svg" width="41%" alt="Slot 3, Castform: machine learning, adapts to data">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/379.png" width="7%" alt="Registeel"><img src="pokemon/04-emerald/assets/party-4.svg" width="41%" alt="Slot 4, Registeel: systems, built to last">
-<br>
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/235.png" width="7%" alt="Smeargle"><img src="pokemon/04-emerald/assets/party-5.svg" width="41%" alt="Slot 5, Smeargle: design, paints UI">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/252.png" width="7%" alt="Treecko"><img src="pokemon/04-emerald/assets/party-6.svg" width="41%" alt="Slot 6, Treecko: learning, student mode">
+<br><br>
+
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/384.png" width="7%" alt="Rayquaza">&nbsp;<img src="pokemon/04-emerald/assets/party-1.svg" width="40%" alt="Slot 1, Rayquaza: full-stack, ground to sky">
+&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/376.png" width="7%" alt="Metagross">&nbsp;<img src="pokemon/04-emerald/assets/party-2.svg" width="40%" alt="Slot 2, Metagross: AI, four brains">
+<br><br>
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/351.png" width="7%" alt="Castform">&nbsp;<img src="pokemon/04-emerald/assets/party-3.svg" width="40%" alt="Slot 3, Castform: machine learning, adapts to data">
+&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/379.png" width="7%" alt="Registeel">&nbsp;<img src="pokemon/04-emerald/assets/party-4.svg" width="40%" alt="Slot 4, Registeel: systems, built to last">
+<br><br>
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/235.png" width="7%" alt="Smeargle">&nbsp;<img src="pokemon/04-emerald/assets/party-5.svg" width="40%" alt="Slot 5, Smeargle: design, paints UI">
+&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/252.png" width="7%" alt="Treecko">&nbsp;<img src="pokemon/04-emerald/assets/party-6.svg" width="40%" alt="Slot 6, Treecko: learning, student mode">
+
+<br><br>
 
 <img src="pokemon/04-emerald/assets/party-bottom.svg" width="100%" alt="Choose a Pokémon. HP bars are decorative: every interest is at full curiosity.">
 
