@@ -1,0 +1,123 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Your Emerald profile: all the text on the title screen, intro, trainer card,
+#  party and bag lives here.
+#
+#  HOW TO UPDATE
+#    Edit this file and push. That works from github.com too: open the file,
+#    click the pencil, then "Commit changes". The "Rebuild Emerald profile"
+#    Action redraws the images and README within a minute or two.
+#    Locally:  python3 pokemon/04-emerald/assets/build.py && pokemon/use.sh 04-emerald
+#
+#  RULES (the build stops with a clear message if one is broken)
+#    • Write normal text. The pixel art shows it in UPPERCASE; the README text version keeps your casing.
+#    • Allowed characters: A-Z 0-9 space . , : ! ? - / ' " & + ( ) # % > < _ = * @ ~ • → é
+#    • Each field has a maximum length (shown in the comments) so it fits its box.
+# ─────────────────────────────────────────────────────────────────────────────
+
+[title]                                   # the GBA title screen at the top
+first_name = "Anurag"                     # big letters, line 1; also on the save screen (max 13)
+last_name  = "Bhowmick"                   # big letters, line 2   (max 15)
+ribbon     = "Student Version"            # green ribbon          (max 30)
+tagline    = "Student • Builder • Explorer"   # over the sea      (max 50)
+username   = "the-wilful-youth"           # bottom-right corner   (max 22)
+
+[intro]                                   # professor dialogue boxes under the title
+# Each [...] is one box with 1 to 3 lines; each line max 43 characters. Add or remove boxes freely.
+boxes = [
+  ["Hi! Sorry to keep you waiting!", "Welcome to the world of Anurag Bhowmick."],
+  ["He's a computer science student. He/him.", "Trainers know him as the-wilful-youth."],
+  ["He explores AI, machine learning,", "modern systems and full stack dev."],
+  ["He builds things that make people go", "\"wait, how did you do that?\""],
+  ["His tools? Whatever gets the job done.", "Right now: building, learning, trying."],
+  ["His adventure is about to unfold!", "Scroll down and leap into the world."],
+]
+
+[trainer]                                 # the green trainer card
+name     = "Anurag Bhowmick"              # (max 21)
+id       = "the-wilful-youth"             # IDNo. label (max 22)
+class    = "CS student"                   # (max 21)
+status   = "Online"                       # also on the save screen (max 13)
+pronouns = "he/him"                       # (max 21)
+mindset  = "learn→build→ship→improve→repeat"   # small line under the fields (max 46)
+monogram = "AB"                           # big letters shown only if there is no photo (max 2)
+photo    = "assets/portrait.jpg"          # your photo in the card frame; any size, auto-cropped to the centre. "" = no photo
+photo_style = "pixel"                     # "pixel" = GBA pixel art, "photo" = the normal photo
+
+# ── Party: exactly 6 Pokémon, one per interest ───────────────────────────────
+# dex = National Pokédex number. The sprite comes from Pokémon Emerald,
+# so use a Gen I to III Pokémon (1 to 386).
+[[party]]
+dex = 384
+species = "Rayquaza"                      # (max 16)
+interest = "full-stack"                   # (max 16)
+note = "ground to sky"                    # used in alt text / text version
+
+[[party]]
+dex = 376
+species = "Metagross"
+interest = "AI"
+note = "four brains"
+
+[[party]]
+dex = 351
+species = "Castform"
+interest = "machine learning"
+note = "adapts to data"
+
+[[party]]
+dex = 379
+species = "Registeel"
+interest = "systems"
+note = "built to last"
+
+[[party]]
+dex = 235
+species = "Smeargle"
+interest = "design"
+note = "paints UI"
+
+[[party]]
+dex = 252
+species = "Treecko"
+interest = "learning"
+note = "student mode"
+
+# ── Bag: exactly 6 pockets (they also become the 6 trainer-card badges) ──────
+# Up to 7 items per pocket, each max 18 characters
+# (the first pocket numbers its items TM01, TM02 …, so max 13 there).
+# Item totals on the bag and save screen are counted automatically.
+[[bag]]
+pocket   = "TMs & HMs"                    # pocket tab  (max 16)
+category = "Languages"                    # under the tab (max 18)
+badge    = "LANG"                         # trainer-card badge label (max 6)
+items    = ["Python", "Java", "C", "C++", "JavaScript", "TypeScript", "C#"]
+
+[[bag]]
+pocket   = "Items"
+category = "Web & Backend"
+badge    = "WEB"
+items    = ["React", "Node.js", "Express", "Flask", "HTML", "CSS"]
+
+[[bag]]
+pocket   = "Key Items"
+category = "Data & AI"
+badge    = "AI"
+items    = ["TensorFlow", "PyTorch", "LangChain", "Keras", "MediaPipe", "FAISS", "scikit-learn"]
+
+[[bag]]
+pocket   = "Poké Balls"
+category = "Databases"
+badge    = "DB"
+items    = ["MongoDB", "MySQL", "SQLite"]
+
+[[bag]]
+pocket   = "PC Storage"
+category = "Cloud & Tools"
+badge    = "CLOUD"
+items    = ["Google Cloud", "Azure", "Heroku", "GitHub", "GitHub Actions", "Figma"]
+
+[[bag]]
+pocket   = "Berries"
+category = "Creative"
+badge    = "ART"
+items    = ["Photoshop", "After Effects", "Premiere Pro", "Audition", "Canva"]

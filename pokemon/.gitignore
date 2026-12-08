@@ -1,0 +1,5 @@
+# local render previews (rebuild with _tools/preview.sh)
+_preview/
+__pycache__/
+# original, uncropped photos (may contain location data): never commit
+photo.jpg
