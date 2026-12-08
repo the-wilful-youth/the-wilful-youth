@@ -24,10 +24,6 @@
 &nbsp;&nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-iii/emerald/252.png" width="7%" alt="Treecko">&nbsp;<img src="pokemon/04-emerald/assets/party-6.svg" width="40%" alt="Slot 6, Treecko: learning, student mode">
 
-<br><br>
-
-<img src="pokemon/04-emerald/assets/party-bottom.svg" width="100%" alt="Choose a Pokémon. HP bars are decorative: every interest is at full curiosity.">
-
 <br><br><br>
 
 <img src="pokemon/04-emerald/assets/bag.svg" width="100%" alt="Anurag's bag, six pockets, 34 items. TMs &amp; HMs (Languages): Python, Java, C, C++, JavaScript, TypeScript, C#. Items (Web &amp; Backend): React, Node.js, Express, Flask, HTML, CSS. Key Items (Data &amp; AI): TensorFlow, PyTorch, LangChain, Keras, MediaPipe, FAISS, scikit-learn. Poké Balls (Databases): MongoDB, MySQL, SQLite. PC Storage (Cloud &amp; Tools): Google Cloud, Azure, Heroku, GitHub, GitHub Actions, Figma. Berries (Creative): Photoshop, After Effects, Premiere Pro, Audition, Canva.">
@@ -44,39 +40,7 @@
 
 <img src="https://streak-stats.demolab.com?user=the-wilful-youth&disable_animations=true&background=F8F0D8&border=283828&stroke=283828&ring=30A860&fire=206838&currStreakNum=283828&sideNums=283828&currStreakLabel=206838&sideLabels=58806A&dates=58806A&border_radius=0&card_width=846" width="100%" alt="Contribution streak for the-wilful-youth: total contributions, current streak and longest streak">
 
-<br><br>
-
-<img src="pokemon/04-emerald/assets/save-bottom.svg" width="100%" alt="Saving. Don't turn off the power. Anurag saved the game.">
-
 <br><br><br>
-
-<img src="pokemon/04-emerald/assets/badge-top.svg" width="100%" alt="Badge case">
-
-<br><br>
-
-<img src="https://github-profile-trophy-kappa.vercel.app/?username=the-wilful-youth&theme=apprentice&column=6&row=1&margin-w=8&margin-h=8" width="100%" alt="GitHub trophies earned by the-wilful-youth">
-
-<br><br>
-
-<img src="pokemon/04-emerald/assets/badge-bottom.svg" width="100%" alt="Trophies are earned from public GitHub activity. More badges await on the road ahead.">
-
-<br><br><br>
-
-<img src="pokemon/04-emerald/assets/route.svg" width="100%" alt="Adventure route map: LEARN, BUILD, SHIP, IMPROVE, REPEAT, with a road looping from REPEAT back to LEARN. You are here: BUILD.">
-
-<br><br><br>
-
-<img src="pokemon/04-emerald/assets/map-top.svg" width="100%" alt="Region map">
-
-<br><br>
-
-<img src="https://raw.githubusercontent.com/the-wilful-youth/the-wilful-youth/output/pokemon/activity-04-emerald.svg" width="100%" alt="Route log: daily GitHub contributions over the last 31 days, each day a tile on the route">
-
-<br><br><br>
-
-<img src="pokemon/04-emerald/assets/snake-box.svg" width="100%" alt="Something is rustling in the tall grass. It's eating the contribution squares!">
-
-<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-wilful-youth/the-wilful-youth/output/pokemon/snake-04-emerald-dark.svg">
@@ -95,16 +59,6 @@
 <a href="mailto:anuragbhowmick1711@gmail.com"><img src="pokemon/04-emerald/assets/partner-gmail.svg" width="31%" alt="Gmail"></a>&nbsp;&nbsp;<a href="https://www.instagram.com/the_wilful_youth/"><img src="pokemon/04-emerald/assets/partner-instagram.svg" width="31%" alt="Instagram"></a>&nbsp;&nbsp;<a href="https://discord.gg/ajqnqjPf"><img src="pokemon/04-emerald/assets/partner-discord.svg" width="31%" alt="Discord (old invite)"></a>
 
 <br><br>
-
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/278.gif" height="44" alt="A Wingull flies off to deliver the mail">
-
-<br><br><br>
-
-<img src="pokemon/04-emerald/assets/credits.svg" width="100%" alt="The end. Thanks for playing! Learning by building, AI plus systems plus design. Press start to play again.">
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=the-wilful-youth&style=for-the-badge&color=30a860&label=TRAINERS%20MET" alt="Profile visitor counter">
 
 <details>
 <summary><b>Text version</b> (everything the screens say)</summary>
