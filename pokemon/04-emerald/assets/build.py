@@ -204,10 +204,11 @@ def arrow(x, y, s=3, fill="#E05038"):
 
 
 def dialog(x, y, w, lines, last=False, s=3):
-    h = 30 + len(lines) * (8 * s + 6) + 6
+    step = 8 * s + 10
+    h = 36 + len(lines) * step + 4
     out = tbox(x, y, w, h)
     for i, ln in enumerate(lines):
-        out += say(ln, x + 30, y + 24 + i * (8 * s + 6), s)
+        out += say(ln, x + 30, y + 26 + i * step, s)
     ax, ay = x + w - 44, y + h - 40
     out += arrow(ax, ay) if last else ""
     return out, h
@@ -318,12 +319,12 @@ def intro():
         b += R(px - w // 2, y, w, 8, c)
     b += say("PROF.'S LAB · NEW GAME", px, 30, 2, CREAM, INK, "middle")
     b += PT("A NEW SAVE FILE WAS CREATED.", px, 56, 2, EMP, anchor="middle")
-    y = 148
+    y = 154
     for i, ln in enumerate(INTRO):
         d, h = dialog(0, y, W, ln, last=i == len(INTRO) - 1)
         b += d
-        y += h + 10
-    svg("intro.svg", W, y - 10, b, html.escape(ALT["intro"]))
+        y += h + 18
+    svg("intro.svg", W, y - 18, b, html.escape(ALT["intro"]))
 
 
 # ---------------------------------------------------------------- 3 trainer card
@@ -433,22 +434,22 @@ PARTY = [(dex, UP(sp), UP(it), note) for dex, sp, it, note in P["party"]]  # (de
 
 
 def plate(i, dex, name, interest, line):
-    W, H = 330, 72
+    W, H = 330, 84
     sel = i == 0
     edge = "#E86848" if sel else INK
     b = cham(0, 0, W, H, 8, edge) + cham(3, 3, W - 6, H - 6, 6, INK if sel else TEALD)
     b += cham(6, 6, W - 12, H - 12, 6, "#3A8C5C" if sel else TEAL)
     b += R(10, 9, W - 20, 3, EML if sel else "#7CA28C")
-    b += say(name, 16, 16, 2, CREAM, INK)
-    b += PT(f"No.{dex:03d}", W - 16, 16, 2, EMP if sel else "#C8DCC8", anchor="end")
+    b += say(name, 16, 18, 2, CREAM, INK)
+    b += PT(f"No.{dex:03d}", W - 16, 18, 2, EMP if sel else "#C8DCC8", anchor="end")
     # interest chip
-    cw = TW(interest, 2) + 16
-    b += cham(16, 38, cw, 24, 3, INK) + R(19, 41, cw - 6, 18, CREAM) + PT(interest, 24, 43, 2, EMD)
+    cw = TW(interest, 2) + 18
+    b += cham(16, 44, cw, 26, 3, INK) + R(19, 47, cw - 6, 20, CREAM) + PT(interest, 25, 50, 2, EMD)
     # decorative HP-style bar, always full
     bx = 16 + cw + 10
     bw = W - 16 - bx
     if bw > 70:
-        b += cham(bx, 40, bw, 22, 3, INK) + PT("HP", bx + 6, 44, 2, "#F8D048") + R(bx + 32, 45, bw - 36, 12, CREAM) + R(bx + 34, 47, bw - 40, 8, "#48D068")
+        b += cham(bx, 46, bw, 22, 3, INK) + PT("HP", bx + 6, 50, 2, "#F8D048") + R(bx + 32, 51, bw - 36, 12, CREAM) + R(bx + 34, 53, bw - 40, 8, "#48D068")
     svg(f"party-{i+1}.svg", W, H, b, html.escape(ALT[f"party-{i+1}"]))
 
 
@@ -466,9 +467,9 @@ def party_frames():
 # ---------------------------------------------------------------- 5 bag
 def bag():
     W = 860
-    cw, ch, gap = 260, 284, 10
-    top = 76
-    H = top + 2 * ch + gap + 16 + 96
+    cw, ch, gap = 260, 314, 14
+    top = 80
+    H = top + 2 * ch + gap + 22 + 114
     b = cham(0, 0, W, H, 12, INK) + cham(4, 4, W - 8, H - 8, 10, "#E8D8A8")
     b += "".join(R(8, y, W - 16, 4, "#E0CE98") for y in range(12, H - 8, 12))
     title = UP(f"{P['first']}'s bag")
@@ -476,19 +477,19 @@ def bag():
     b += cham(20, 16, tw, 46, 4, INK) + cham(23, 19, tw - 6, 40, 4, EM) + say(title, 36, 30, 3, CREAM, EMD)
     b += say(f"6 POCKETS · {N_ITEMS} ITEMS", W - 24, 32, 2, INK, CREAM, "end")
     for k, (pocket, cat, _, items) in enumerate(STACK):
-        x = 25 + (k % 3) * (cw + gap)
+        x = 26 + (k % 3) * (cw + gap)
         y = top + (k // 3) * (ch + gap)
-        b += cham(x, y, cw, ch, 6, INK) + cham(x + 3, y + 3, cw - 6, 52, 4, EMD if k else EM)
-        b += say(f"◀ {pocket} ▶", x + cw // 2, y + 10, 2, CREAM, INK, "middle")
-        b += PT(cat, x + cw // 2, y + 32, 2, EMP, anchor="middle")
-        b += cham(x + 3, y + 58, cw - 6, ch - 61, 4, WHITE)
+        b += cham(x, y, cw, ch, 6, INK) + cham(x + 3, y + 3, cw - 6, 54, 4, EMD if k else EM)
+        b += say(f"◀ {pocket} ▶", x + cw // 2, y + 11, 2, CREAM, INK, "middle")
+        b += PT(cat, x + cw // 2, y + 34, 2, EMP, anchor="middle")
+        b += cham(x + 3, y + 60, cw - 6, ch - 63, 4, WHITE)
         for j, it in enumerate(items + ["CANCEL"]):
-            iy = y + 72 + j * 24
+            iy = y + 76 + j * 27
             label = f"TM{j+1:02d} {it}" if k == 0 and it != "CANCEL" else it
             if j == 0:
                 b += PT("▶", x + 14, iy, 2, "#E05038")
             b += say(label, x + 34, iy, 2, INK if it != "CANCEL" else TEAL)
-    d, h = dialog(20, H - 108, W - 40, ["TOOLS? WHATEVER GETS THE JOB DONE.", "▶ = FIRST PICK IN EACH POCKET."], last=True)
+    d, h = dialog(20, H - 122, W - 40, ["TOOLS? WHATEVER GETS THE JOB DONE.", "▶ = FIRST PICK IN EACH POCKET."], last=True)
     b += d
     svg("bag.svg", W, H, b, html.escape(ALT["bag"]))
 
@@ -593,11 +594,11 @@ def link():
     b += PT("CHOOSE A TRADE PARTNER BELOW. EACH ONE IS A REAL LINK.", W // 2, H - 26, 2, CREAM, anchor="middle")
     svg("link-cable.svg", W, H, b, "Trade center: two handhelds joined by a link cable. Choose a trade partner below.")
     for name, sub in SOCIALS:
-        w, h = 270, 88  # shown 3 per row at 32% width; name + caption sized to stay legible when scaled
+        w, h = 296, 96  # shown 3 per row at 31% width; generous padding so captions don't crowd edges
         p = tbox(0, 0, w, h, 3, EM if name != "DISCORD" else TEAL)
-        p += PT("▶", 22, 20, 3, "#E05038") + say(name, 48, 20, 3)
-        p += PT(sub, 22, 54, 2, TEALD)
-        assert 22 + TW(sub, 2) <= w - 30 and 48 + TW(name, 3) <= w - 30, f"{name} plate text overflows"
+        p += PT("▶", 24, 22, 3, "#E05038") + say(name, 50, 22, 3)
+        p += PT(sub, 24, 58, 2, TEALD)
+        assert 24 + TW(sub, 2) <= w - 24 and 50 + TW(name, 3) <= w - 24, f"{name} plate text overflows"
         svg(f"partner-{name.lower()}.svg", w, h, p, f"Trade partner: {name.title()}")
 
 
