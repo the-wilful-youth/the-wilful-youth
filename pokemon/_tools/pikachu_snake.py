@@ -54,8 +54,10 @@ def convert_svg(path: str) -> None:
     # Remove any additional snake segments (s4+) if present
     svg = re.sub(r'<rect class="s s(?:[4-9]|[1-9]\d+)"[^>]*/>', "", svg)
 
-    with open(path, "w", encoding="utf-8") as f:
+    tmp = f"{path}.tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
         f.write(svg)
+    os.replace(tmp, path)
     print(f"Converted {path} -> Animated Pikachu + spark trail")
 
 
