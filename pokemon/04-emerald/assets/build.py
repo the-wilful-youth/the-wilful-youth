@@ -504,10 +504,7 @@ def save_frames():
     b += tbox(436, 0, 424, 196, band=TEAL)
     b += say("SAVE FILE", 464, 26, 3, INK) + say("LOCATION:", 464, 68, 2, TEAL, None) + say("GITHUB.COM", 464, 88, 3, INK)
     b += say("DATA: LIVE FROM GITHUB", 464, 130, 2, TEAL, None) + say("UPDATES ITSELF.", 464, 150, 2, TEAL, None)
-    d, h = dialog(0, 210, 640, ["WOULD YOU LIKE TO SAVE THE GAME?"])
-    b += d
-    b += tbox(656, 210, 204, h) + say("▶YES", 682, 210 + h // 2 - 10, 3) + say("NO", 796, 210 + h // 2 - 10, 3)
-    svg("save-top.svg", W, 210 + h, b, html.escape(ALT["save-top"]))
+    svg("save-top.svg", W, 196, b, html.escape(ALT["save-top"]))
     d, h = dialog(0, 0, W, ["SAVING... DON'T TURN OFF THE POWER.", UP(f"{P['first']} saved the game.")], last=True)
     svg("save-bottom.svg", W, h, d, html.escape(ALT["save-bottom"]))
 

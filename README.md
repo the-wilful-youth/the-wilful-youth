@@ -46,10 +46,6 @@
 
 <br><br><br>
 
-<img src="pokemon/04-emerald/assets/link-cable.svg" width="100%" alt="Trade center: two handhelds joined by a link cable. Choose a trade partner below.">
-
-<br><br>
-
 <a href="https://www.thewilfulyouth.dev/"><img src="pokemon/04-emerald/assets/partner-website.svg" width="31%" alt="Website: thewilfulyouth.dev"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/anuragbhowmick/"><img src="pokemon/04-emerald/assets/partner-linkedin.svg" width="31%" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://github.com/the-wilful-youth"><img src="pokemon/04-emerald/assets/partner-github.svg" width="31%" alt="GitHub"></a>
 <br><br>
 <a href="mailto:anuragbhowmick1711@gmail.com"><img src="pokemon/04-emerald/assets/partner-gmail.svg" width="31%" alt="Gmail"></a>&nbsp;&nbsp;<a href="https://www.instagram.com/the_wilful_youth/"><img src="pokemon/04-emerald/assets/partner-instagram.svg" width="31%" alt="Instagram"></a>&nbsp;&nbsp;<a href="https://discord.gg/ajqnqjPf"><img src="pokemon/04-emerald/assets/partner-discord.svg" width="31%" alt="Discord (old invite)"></a>
