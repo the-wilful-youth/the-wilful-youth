@@ -38,6 +38,18 @@
 
 <br><br><br>
 
+<img src="https://raw.githubusercontent.com/the-wilful-youth/the-wilful-youth/output/pokemon/companion.gif" height="72" alt="Live streak companion (Pichu, Pikachu, or Raichu)">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/the-wilful-youth/the-wilful-youth/output/pokemon/companion-plate.svg" width="79%" alt="Companion evolution status plate based on current contribution streak">
+
+<br><br>
+
+<img src="https://raw.githubusercontent.com/the-wilful-youth/the-wilful-youth/output/pokemon/hoenn-island.svg" width="100%" alt="Hoenn Activity Map: 3D isometric contribution island of the last 22 weeks">
+
+<br><br>
+
+<img src="https://raw.githubusercontent.com/the-wilful-youth/the-wilful-youth/output/pokemon/latest-move.svg" width="100%" alt="Latest GitHub activity displayed as a Pokémon Emerald battle move">
+
+<br><br><br>
+
 <a href="https://www.thewilfulyouth.dev/"><img src="assets/partner-website.svg" width="31%" alt="Website: thewilfulyouth.dev"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/anuragbhowmick/"><img src="assets/partner-linkedin.svg" width="31%" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://github.com/the-wilful-youth"><img src="assets/partner-github.svg" width="31%" alt="GitHub"></a>
 <br><br>
 <a href="mailto:anuragbhowmick1711@gmail.com"><img src="assets/partner-gmail.svg" width="31%" alt="Gmail"></a>&nbsp;&nbsp;<a href="https://www.instagram.com/the_wilful_youth/"><img src="assets/partner-instagram.svg" width="31%" alt="Instagram"></a>&nbsp;&nbsp;<a href="https://discord.gg/ajqnqjPf"><img src="assets/partner-discord.svg" width="31%" alt="Discord (old invite)"></a>

@@ -47,6 +47,11 @@ jobs:
       - name: Replace Emerald snake with Pikachu
         run: python3 pokemon/_tools/pikachu_snake.py dist/pokemon/snake-04-emerald-light.svg dist/pokemon/snake-04-emerald-dark.svg
 
+      - name: Generate Emerald activity widgets
+        run: python3 pokemon/_tools/emerald_activity.py dist/pokemon
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Generate activity graphs
         run: python3 pokemon/_tools/activity.py dist/pokemon
         env:
