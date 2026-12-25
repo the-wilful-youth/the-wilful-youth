@@ -38,14 +38,6 @@
 
 <br><br><br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-wilful-youth/the-wilful-youth/output/pokemon/pikachu-arena-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/the-wilful-youth/the-wilful-youth/output/pokemon/pikachu-arena-light.svg">
-  <img width="100%" alt="Pikachu Thunderbolt Arena: moving Pikachu hopping across the-wilful-youth's 24-week contribution skyline toward ketchup" src="https://raw.githubusercontent.com/the-wilful-youth/the-wilful-youth/output/pokemon/pikachu-arena-dark.svg">
-</picture>
-
-<br><br><br>
-
 <a href="https://www.thewilfulyouth.dev/"><img src="assets/partner-website.svg" width="31%" alt="Website: thewilfulyouth.dev"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/anuragbhowmick/"><img src="assets/partner-linkedin.svg" width="31%" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://github.com/the-wilful-youth"><img src="assets/partner-github.svg" width="31%" alt="GitHub"></a>
 <br><br>
 <a href="mailto:anuragbhowmick1711@gmail.com"><img src="assets/partner-gmail.svg" width="31%" alt="Gmail"></a>&nbsp;&nbsp;<a href="https://www.instagram.com/the_wilful_youth/"><img src="assets/partner-instagram.svg" width="31%" alt="Instagram"></a>&nbsp;&nbsp;<a href="https://discord.gg/ajqnqjPf"><img src="assets/partner-discord.svg" width="31%" alt="Discord (old invite)"></a>
